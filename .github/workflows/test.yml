@@ -1,0 +1,30 @@
+name: CI · Metrics, API and fixtures
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Python tests
+        run: python -m unittest discover -s tests -v
+      - name: Frontend syntax
+        run: |
+          node --check public/assets/app.js
+          node --check public/assets/landing.js
+      - name: Reproducible fixtures
+        run: |
+          python backend/generate_demo.py
+          python scripts/export_static.py
+          git diff --exit-code -- data/ public/data/
+      - name: Verify package
+        run: python scripts/verify_release.py

@@ -1,0 +1,38 @@
+{
+  "ES-MX": {
+    "locale": "es-MX", "country":"México", "currency":"USD",
+    "eyebrow":"ORBE BUSINESS · FINANZAS PARA EQUIPOS",
+    "brand":"ORBE Business", "short":"Finanzas claras. Equipos ágiles.",
+    "headline_a":"Centraliza pagos, tarjetas y gastos en un solo lugar.",
+    "headline_b":"Menos tiempo conciliando. Más tiempo haciendo crecer tu negocio.",
+    "proof_a":"Control de gastos para equipos en movimiento.",
+    "proof_b":"Más claridad para cada decisión financiera.",
+    "landing_title":"Haz que tus finanzas trabajen contigo.",
+    "landing_description":"Una plataforma ilustrativa para organizar pagos, visibilidad y gastos de equipos. Caso de demostración, no producto financiero real.",
+    "cta_a":"Solicitar una demo", "cta_b":"Explorar la plataforma", "trust":"Visualización, control y menos tareas repetitivas", "micro":"Sin compromisos ni datos bancarios. Simulación de UX."
+  },
+  "ES-CO": {
+    "locale": "es-CO", "country":"Colombia", "currency":"USD",
+    "eyebrow":"ORBE BUSINESS · GESTIÓN FINANCIERA PARA EQUIPOS",
+    "brand":"ORBE Business", "short":"Más control para tu operación.",
+    "headline_a":"Organiza pagos, tarjetas y gastos desde un solo lugar.",
+    "headline_b":"Dedica menos horas a conciliar y más a hacer crecer tu empresa.",
+    "proof_a":"Visibilidad para una operación en movimiento.",
+    "proof_b":"Decisiones con contexto financiero, sin fricción innecesaria.",
+    "landing_title":"Tu operación merece más claridad.",
+    "landing_description":"Propuesta ficticia para simplificar pagos y seguimiento de gastos empresariales. Proyecto demostrativo sin servicios financieros reales.",
+    "cta_a":"Agendar demostración", "cta_b":"Conocer la solución", "trust":"Información clara, equipos conectados y seguimiento", "micro":"Sin registro financiero. Experiencia simulada."
+  },
+  "PT-BR": {
+    "locale": "pt-BR", "country":"Brasil", "currency":"USD",
+    "eyebrow":"ORBE BUSINESS · GESTÃO FINANCEIRA PARA EQUIPES",
+    "brand":"ORBE Business", "short":"Mais clareza. Menos burocracia.",
+    "headline_a":"Reúna pagamentos, cartões e despesas em um só lugar.",
+    "headline_b":"Menos tempo conciliando. Mais tempo fazendo sua empresa crescer.",
+    "proof_a":"Visibilidade para equipes em movimento.",
+    "proof_b":"Mais contexto para cada decisão financeira.",
+    "landing_title":"Simplifique a gestão. Ganhe tempo.",
+    "landing_description":"Plataforma fictícia de gestão de despesas e pagamentos para demonstração de design. Nenhum serviço financeiro é oferecido.",
+    "cta_a":"Solicitar demonstração", "cta_b":"Conhecer a plataforma", "trust":"Visibilidade, controle e rotinas mais simples", "micro":"Nenhum dado bancário é solicitado. Simulação de UX."
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "EXP-101",
+    "name": "Benefit-first creative",
+    "channel": "Meta",
+    "hypothesis": "A benefit-led headline will earn more qualified leads than a features-led headline without increasing CPA.",
+    "control": "Product features",
+    "challenger": "Time saved",
+    "allocation": "50/50 simulated allocation, equal 14-day window",
+    "primary_metric": "CPA (ad spend / acquired customers)",
+    "guardrails": [
+      "MQL rate",
+      "Lead CVR",
+      "Country-specific copy review"
+    ],
+    "status": "simulated",
+    "markets": [
+      "ES-MX",
+      "ES-CO",
+      "PT-BR"
+    ]
+  },
+  {
+    "id": "EXP-102",
+    "name": "Social proof message",
+    "channel": "LinkedIn",
+    "hypothesis": "Proof-led layouts improve downstream conversion for finance decision-makers more than they improve clicks.",
+    "control": "Clean product shot",
+    "challenger": "Proof-led layout",
+    "allocation": "50/50 simulated allocation, equal 14-day window",
+    "primary_metric": "CPA (ad spend / acquired customers)",
+    "guardrails": [
+      "MQL rate",
+      "Lead CVR",
+      "Country-specific copy review"
+    ],
+    "status": "simulated",
+    "markets": [
+      "ES-MX",
+      "ES-CO",
+      "PT-BR"
+    ]
+  },
+  {
+    "id": "EXP-103",
+    "name": "Low-friction landing CTA",
+    "channel": "Google",
+    "hypothesis": "A lower-friction CTA increases traffic response but may reduce purchase intent; use CPA and lead quality to decide.",
+    "control": "Book a demo",
+    "challenger": "Explore the platform",
+    "allocation": "50/50 simulated allocation, equal 14-day window",
+    "primary_metric": "CPA (ad spend / acquired customers)",
+    "guardrails": [
+      "MQL rate",
+      "Lead CVR",
+      "Country-specific copy review"
+    ],
+    "status": "simulated",
+    "markets": [
+      "ES-MX",
+      "ES-CO",
+      "PT-BR"
+    ]
+  }
+]
