@@ -26,7 +26,8 @@ El prototipo permite filtrar por mercado, comparar variantes, generar un brief b
 3. **Dashboard.** Mercado, procedencia, KPIs y señales de adquisición.
 4. **Experimento.** EXP-103 y el costo de interpretar CTR de forma aislada.
 5. **Creative Studio.** Anuncio, variantes y brief por reglas.
-6. **Localización y cierre.** Tres mercados, landing PT-BR y alcance del ejercicio.
+6. **Localización.** Tres mercados, sus llamadas a la acción y la landing PT-BR.
+7. **Recorrido y alcance.** Vista móvil, revisión humana y créditos del ejercicio.
 
 **Etiquetas sugeridas:** Art Direction, Branding, Growth Design, UX/UI, Design Systems, Data Visualization.
 
