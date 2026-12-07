@@ -2,7 +2,7 @@
 
 **A working Growth Design × Performance Marketing × AI Operations spec product.**
 
-[Leer en español](README.es.md) · [Case study](docs/CASE_STUDY.md) · [Experiment framework](docs/EXPERIMENTATION.md) · [AI workflow](docs/AI_WORKFLOW.md) · [Architecture](docs/ARCHITECTURE.md)
+[Leer en español](README.es.md) · [Case study](docs/CASE_STUDY.md) · [Experiment framework](docs/EXPERIMENTATION.md) · [AI workflow](docs/AI_WORKFLOW.md) · [Architecture](docs/ARCHITECTURE.md) · [Brand system](docs/brand/IDENTIDAD.md)
 
 ![PULSO — Growth Intelligence dashboard](docs/screenshots/dashboard.png)
 
@@ -41,6 +41,8 @@ These values are **computed correctly for fictional input**. The p-values are ma
 
 ## Visual experience
 
+The interface uses a custom signal mark, a plum and warm paper palette, locally served Open Sans, and distinct identities for the PULSO workspace and fictional ORBE Business. The overview links directly to EXP-103 so reviewers can investigate the relationship between CTR and CPA. See the [brand system](docs/brand/IDENTIDAD.md) and [portfolio copy in Spanish](docs/PORTAFOLIO.es.md).
+
 | Creative Studio | A/B Analytics |
 | :---: | :---: |
 | ![Creative previews](docs/screenshots/studio.png) | ![A/B comparison](docs/screenshots/experiments.png) |
@@ -51,7 +53,7 @@ These values are **computed correctly for fictional input**. The p-values are ma
 
 ## Start locally (zero Python dependencies)
 
-Requires **Python 3.11+**. The included web assets work offline without third-party fonts or CDNs.
+Requires **Python 3.11+**. The included web assets use local fonts and work offline without a CDN.
 
 ```bash
 python backend/generate_demo.py

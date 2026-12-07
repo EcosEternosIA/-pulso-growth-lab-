@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 64" role="img" aria-labelledby="title">
+  <title id="title">PULSO Growth Lab</title>
+  <rect width="64" height="64" rx="15" fill="#FF8055"/>
+  <path d="M12 42h11l7-22 6 24 6-13h10" fill="none" stroke="#211B27" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="31" r="3" fill="#211B27"/>
+  <g fill="#FFF7EF" fill-rule="evenodd">
+    <path d="M82 8h20c10 0 15 5 15 13s-5 13-15 13H91v9h-9zm9 8v10h10c5 0 7-2 7-5s-2-5-7-5z"/>
+    <path d="M125 8h9v21c0 5 3 7 9 7s9-2 9-7V8h9v21c0 10-6 15-18 15s-18-5-18-15z"/>
+    <path d="M171 8h9v27h20v8h-29z"/>
+    <path d="M239 12l-4 7c-5-3-10-4-15-4-4 0-6 1-6 3 0 7 26 1 26 15 0 7-7 11-17 11-7 0-14-2-20-5l4-7c6 3 11 5 17 5 5 0 7-1 7-3 0-7-26-2-26-15 0-7 6-12 16-12 6 0 13 2 18 5z"/>
+    <path d="M257 7a19 19 0 1 0 0 38 19 19 0 0 0 0-38zm0 8a11 11 0 1 1 0 22 11 11 0 0 1 0-22z" transform="translate(10 0) scale(.97 1)"/>
+  </g>
+  <text x="82" y="60" fill="#D9CDDD" font-family="monospace" font-size="10" letter-spacing="3">GROWTH LAB</text>
+</svg>
