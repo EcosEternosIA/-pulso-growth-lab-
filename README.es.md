@@ -18,6 +18,12 @@ Un equipo creativo puede producir decenas de variantes sin comprender qué mensa
 4. **Localización:** mensajes ES-MX, ES-CO y PT-BR, con una landing por mercado y variante.
 5. **Operaciones:** validación de CSV, alertas con poco ruido, revisiones auditables y conexiones opcionales con credenciales.
 
+## Identidad y recorrido
+
+El símbolo de PULSO toma la forma de una señal que termina en un punto de lectura. La interfaz usa ciruela, papel y un acento naranja. El verde identifica a ORBE Business dentro del Creative Studio y su landing. Desde la vista general se puede abrir directamente el EXP-103 y seguir la decisión hasta la revisión humana.
+
+[Identidad gráfica](docs/brand/IDENTIDAD.md) · [Caso y textos de publicación](docs/PORTAFOLIO.es.md)
+
 ## Evidencia del producto
 
 ![Dashboard PULSO](docs/screenshots/dashboard.png)

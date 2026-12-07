@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 300">
+  <defs>
+    <pattern id="matrix" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0V23" fill="none" stroke="#D9ABB8" stroke-opacity=".16"/></pattern>
+    <linearGradient id="signal" x2="1" y2="0"><stop stop-color="#FF8055" stop-opacity=".35"/><stop offset=".35" stop-color="#FF8055"/><stop offset="1" stop-color="#FFB697"/></linearGradient>
+  </defs>
+  <path d="M18 18h470v264H18z" fill="url(#matrix)"/>
+  <g fill="none" stroke="#C79AAA" stroke-opacity=".36">
+    <path d="M235 28v244M28 154h454" stroke-dasharray="3 5"/>
+    <circle cx="257" cy="150" r="113"/><circle cx="257" cy="150" r="84"/><circle cx="257" cy="150" r="53"/>
+    <path d="M18 35V18h17m436 0h17v17M18 265v17h17m436 0h17v-17"/>
+  </g>
+  <path d="M34 194h90l36-35 42 20 43-110 40 152 40-80 29 26 52-48 55 0" fill="none" stroke="#FF8055" stroke-width="16" opacity=".09" stroke-linejoin="round"/>
+  <path d="M34 194h90l36-35 42 20 43-110 40 152 40-80 29 26 52-48 55 0" fill="none" stroke="url(#signal)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#FFB697"><circle cx="245" cy="69" r="5"/><circle cx="285" cy="221" r="5"/><circle cx="461" cy="119" r="6"/></g>
+  <g font-family="monospace" font-size="10" letter-spacing="2" fill="#E7C8D3"><text x="34" y="44">SEÑAL CREATIVA</text><text x="354" y="263">PULSO / A·B</text></g>
+</svg>

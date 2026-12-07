@@ -17,3 +17,16 @@
 - Production auth and permissions; live connectors; rate limiting; real integration contract tests.
 - Localization review by native readers and legal counsel.
 - Commercial campaign attribution validation.
+
+## Product identity refresh
+
+The local API and the static site were both rendered in Chromium. The browser journey checks CSV export, the direct overview link to EXP-103, keyboard focus after navigation, market and variant selection in Creative Studio, the rules-based brief, localization, alerts, mobile navigation and the PT-BR conversion dialog. Static-mode checks cover disabled CSV import and browser-only review persistence. The local API suite covers successful and rejected server writes.
+
+To reproduce the browser walkthrough with the local server running, install Playwright in a development environment and run:
+
+```bash
+python -m playwright install chromium
+python scripts/render_preview.py
+```
+
+For the static scenario, serve `public/` over HTTP and pass its address with `--url` and add `--static`. Use `--output` to direct captures to a different folder. These are targeted interaction and layout checks, not an accessibility conformance audit.

@@ -24,7 +24,7 @@ Imagine a three-country B2B acquisition team launching performance creatives on 
 
 - **Visual hierarchy:** lead with audience benefit, not tool features; frame the financial dashboard as an illustration, never a screenshot of a real provider.
 - **Message matching:** the ad CTA and mock landing page use the same market-specific verbal angle, reducing conceptual discontinuity.
-- **Design system:** navy, warm green and editorial typography; reusable layout scales across variants rather than manually reinventing each visual.
+- **Design system:** a plum and warm paper workspace, orange primary actions, a custom pulse mark, and a separate forest-green identity for ORBE. The overview takes readers to the EXP-103 evidence and the review keeps the experiment context.
 - **Localization:** separate ES-MX / ES-CO / PT-BR strings and CTAs for editorial review, not literal machine translation.
 - **Human QA:** claims, language, visual coherence and accessibility must be approved prior to any real release.
 
